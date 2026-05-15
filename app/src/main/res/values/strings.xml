@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Navigation Drawer Ibtissam</string>
+    <string name="navigation_drawer_open">Ouvrir le menu</string>
+    <string name="navigation_drawer_close">Fermer le menu</string>
+    <string name="nav_header_title">Ibtissam Space</string>
+    <string name="nav_header_subtitle">ibtissam@example.com</string>
+</resources>

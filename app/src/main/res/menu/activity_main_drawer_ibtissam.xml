@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_ibtissam_1"
+            android:icon="@drawable/ic_home_ibtissam"
+            android:title="Fragment Ibtissam 1" />
+        <item
+            android:id="@+id/nav_ibtissam_2"
+            android:icon="@drawable/ic_dashboard_ibtissam"
+            android:title="Fragment Ibtissam 2" />
+        <item
+            android:id="@+id/nav_ibtissam_list"
+            android:icon="@drawable/ic_list_ibtissam"
+            android:title="Liste Ibtissam" />
+    </group>
+</menu>
